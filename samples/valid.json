@@ -1,0 +1,166 @@
+{
+  "parcels": [
+    {
+      "id": "rectangle",
+      "unit": "ft_intl",
+      "stated_area": {
+        "value": "0.58",
+        "unit": "ac"
+      },
+      "calls": [
+        {
+          "type": "line",
+          "bearing": "N45-12-30E",
+          "distance": "120.50"
+        },
+        {
+          "type": "line",
+          "bearing": "S44-47-30E",
+          "distance": "210.00"
+        },
+        {
+          "type": "line",
+          "bearing": "S45-12-30W",
+          "distance": "120.50"
+        },
+        {
+          "type": "line",
+          "bearing": "N44-47-30W",
+          "distance": "210.00"
+        }
+      ]
+    },
+    {
+      "id": "curve-right",
+      "unit": "ft_intl",
+      "stated_area": {
+        "value": "0.62",
+        "unit": "ac"
+      },
+      "calls": [
+        {
+          "type": "line",
+          "bearing": "N45-12-30E",
+          "distance": "120.50"
+        },
+        {
+          "type": "curve",
+          "turn": "right",
+          "radius": "500.00",
+          "chord": "210.00",
+          "chord_bearing": "S44-47-30E"
+        },
+        {
+          "type": "line",
+          "bearing": "S45-12-30W",
+          "distance": "120.50"
+        },
+        {
+          "type": "line",
+          "bearing": "N44-47-30W",
+          "distance": "210.00"
+        }
+      ]
+    },
+    {
+      "id": "blm-table-9-2",
+      "unit": "ch",
+      "stated_area": {
+        "value": "1.42",
+        "unit": "ac"
+      },
+      "calls": [
+        {
+          "type": "line",
+          "bearing": "S86-46E",
+          "distance": "3.20"
+        },
+        {
+          "type": "line",
+          "bearing": "N33-00E",
+          "distance": "2.20"
+        },
+        {
+          "type": "line",
+          "bearing": "N48-30W",
+          "distance": "3.50"
+        },
+        {
+          "type": "line",
+          "bearing": "S61-15W",
+          "distance": "2.90"
+        },
+        {
+          "type": "line",
+          "bearing": "S16-30E",
+          "distance": "2.70"
+        }
+      ]
+    },
+    {
+      "id": "blm-table-9-3",
+      "unit": "ch",
+      "stated_area": {
+        "value": "105.23",
+        "unit": "ac"
+      },
+      "calls": [
+        {
+          "type": "line",
+          "bearing": "S0-01E",
+          "distance": "5.32"
+        },
+        {
+          "type": "line",
+          "bearing": "S89-57E",
+          "distance": "80.00"
+        },
+        {
+          "type": "line",
+          "bearing": "North",
+          "distance": "23.20"
+        },
+        {
+          "type": "line",
+          "bearing": "S85-00W",
+          "distance": "13.00"
+        },
+        {
+          "type": "line",
+          "bearing": "S72-00W",
+          "distance": "7.10"
+        },
+        {
+          "type": "line",
+          "bearing": "S64-30W",
+          "distance": "13.00"
+        },
+        {
+          "type": "line",
+          "bearing": "S40-30W",
+          "distance": "5.40"
+        },
+        {
+          "type": "line",
+          "bearing": "S77-45W",
+          "distance": "7.00"
+        },
+        {
+          "type": "line",
+          "bearing": "N76-00W",
+          "distance": "7.40"
+        },
+        {
+          "type": "line",
+          "bearing": "S80-00W",
+          "distance": "12.00"
+        },
+        {
+          "type": "line",
+          "bearing": "S81-07W",
+          "distance": "19.45"
+        }
+      ]
+    }
+  ]
+}
