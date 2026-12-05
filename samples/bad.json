@@ -1,0 +1,37 @@
+{
+  "parcels": [
+    {
+      "id": "bad-curve",
+      "unit": "ft_intl",
+      "stated_area": {
+        "value": "0.62",
+        "unit": "ac"
+      },
+      "calls": [
+        {
+          "type": "line",
+          "bearing": "N45-12-30E",
+          "distance": "120.50"
+        },
+        {
+          "type": "curve",
+          "turn": "right",
+          "radius": "500.00",
+          "chord": "210.00",
+          "chord_bearing": "S44-47-30E",
+          "arc": "215.00"
+        },
+        {
+          "type": "line",
+          "bearing": "S45-12-30W",
+          "distance": "120.50"
+        },
+        {
+          "type": "line",
+          "bearing": "N44-47-30W",
+          "distance": "210.00"
+        }
+      ]
+    }
+  ]
+}
